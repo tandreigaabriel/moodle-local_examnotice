@@ -226,3 +226,7 @@ GNU GPL v3 — same as Moodle core.
 
 - Harden notice rendering and activity access checks.
 - Add security and privacy regression coverage.
+
+## Testing
+
+On a configured synthetic Moodle test site, run `vendor/bin/phpunit --testsuite local_examnotice_testsuite` and `vendor/bin/behat --config /path/to/behat.yml --tags "@local_examnotice&&~@javascript"`. Run the JavaScript scenarios separately with a configured browser.
