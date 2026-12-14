@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3 (2026121400)
+
+- Added PHPUnit coverage for privacy, notice actions and rendering; added Behat scenarios and CI execution.
+- No plugin behaviour changes.
+
 ## 1.0.2 (2026112500)
 
 - Copyright holder: TAG Digital Solutions Ltd.

@@ -87,3 +87,6 @@ jobs:
 
       - name: PHPUnit
         run: moodle-plugin-ci phpunit
+
+      - name: Behat
+        run: moodle-plugin-ci behat --tags="@local_examnotice&&~@javascript"
